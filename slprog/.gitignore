@@ -40,3 +40,9 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Dati sensibili del grossista e chiavi segrete
+*.csv
+*.xlsx
+/data
+.env
